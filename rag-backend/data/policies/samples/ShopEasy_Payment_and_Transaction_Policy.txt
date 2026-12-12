@@ -1,0 +1,13 @@
+1. Accepted Payment Methods
+
+DEMONSTRATION POLICY NOTICE: This document is a realistic sample policy created solely for demonstrating the ShopEasy RAG Customer Support Chatbot. It is not an actual legally binding company policy.
+
+ShopEasy accepts Credit Cards, Debit Cards, UPI, NetBanking, ShopEasy Wallet, and Cash on Delivery (COD). Cash on Delivery is available for eligible pin codes on orders up to Rs. 10,000 ($150).
+
+2. Failed Payments and Auto-Reversal Rules
+
+If your payment fails during checkout but the amount is deducted from your bank account, UPI app, or card, do not place duplicate orders immediately. Failed transactions are automatically reconciled and reversed by the bank or payment gateway within 5 to 7 business days (UPI reversals typically complete within 24 to 48 hours). If the amount is not credited after 7 business days, contact ShopEasy Support with your transaction reference number.
+
+3. Duplicate Charges and Payment Security
+
+If you were charged twice for a single order, share your order ID and bank UTR or transaction reference with customer support; verified duplicate charges are refunded within 5 business days. All transactions use PCI-DSS compliant SSL encryption. ShopEasy representatives will never ask for your card PIN, CVV, OTP, or UPI PIN.

@@ -1,0 +1,48 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python generated files
+*.log
+*.db
+
+# ML models and generated data
+*.pkl
+*.pt
+*.pth
+*.faiss
+*.index
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+target/
+
+# Keep local database credentials private
+src/main/resources/application.properties
+
+# Generated RAG index
+rag-backend/data/faiss_index/
+
+# Local frontend Git history backup
+frontend_git_backup/

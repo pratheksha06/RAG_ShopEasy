@@ -1,0 +1,15 @@
+1. Standard and Express Delivery Timelines
+
+DEMONSTRATION POLICY NOTICE: This document is a realistic sample policy created solely for demonstrating the ShopEasy RAG Customer Support Chatbot. It is not an actual legally binding company policy.
+
+Orders are typically dispatched within 24 hours of confirmation (excluding Sundays and public holidays). Delivery timelines depend on your location and shipping tier:
+- Standard Delivery: 3 to 5 business days for metro cities, and 5 to 7 business days for non-metro and remote locations.
+- Express Delivery: 1 to 2 business days in eligible metropolitan pin codes.
+
+2. Shipping Charges and Free Delivery Threshold
+
+ShopEasy offers free Standard Delivery on all orders totaling Rs. 499 ($25) or more. Orders below Rs. 499 incur a flat Standard Delivery fee of Rs. 49 ($3). Express Delivery carries a flat fee of Rs. 99 ($6) per order regardless of order value.
+
+3. Order Tracking and Failed Delivery Attempts
+
+A live tracking link is sent via SMS and email once your order ships. Our courier partner makes up to 3 delivery attempts over consecutive business days. If all 3 attempts fail because the customer is unreachable, the shipment returns to our fulfillment center and a prepaid refund is initiated within 5 business days.

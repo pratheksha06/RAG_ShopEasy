@@ -1,0 +1,13 @@
+1. Cancelling an Order Before Dispatch
+
+DEMONSTRATION POLICY NOTICE: This document is a realistic sample policy created solely for demonstrating the ShopEasy RAG Customer Support Chatbot. It is not an actual legally binding company policy.
+
+You can cancel an order free of charge anytime before it is packed or dispatched by visiting 'My Orders', selecting the order, and clicking 'Cancel Order'. Instant confirmation is sent via email and SMS.
+
+2. Cancelling After Shipment and Exceptions
+
+Once an order has been shipped or handed over to the courier, direct cancellation is no longer available. In that case, you may refuse the package at the time of delivery or submit a return request after delivery under our Return Policy. Customized or made-to-order products can only be cancelled within 2 hours of order placement.
+
+3. Refunds for Cancelled Prepaid Orders
+
+For cancelled prepaid orders, the full amount is automatically refunded to the original payment source within 3 to 5 business days (24 to 48 hours for UPI and ShopEasy Wallet).
